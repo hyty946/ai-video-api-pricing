@@ -1,0 +1,86 @@
+{
+  "about": "List prices published by each model's maker for its own API. Checked by hand against the source page; `checked` is the day a person last read the page.",
+  "entries": [
+    {
+      "model": "Seedance 2.5",
+      "maker": "ByteDance",
+      "provider": "BytePlus ModelArk",
+      "unit": "usd_per_million_tokens",
+      "rates": { "480p": 10.7, "720p": 10.7, "1080p": 11.7, "4k": 4.7 },
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
+      "checked": "2026-12-01",
+      "note": "Online inference, input without video. A request with a video input has a lower token price and bills the input seconds too."
+    },
+    {
+      "model": "Seedance 2.5 Flash",
+      "maker": "ByteDance",
+      "provider": "BytePlus ModelArk",
+      "unit": "usd_per_million_tokens",
+      "rates": { "480p": 7.0, "720p": 7.0 },
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
+      "checked": "2026-12-01",
+      "note": "Online inference, input without video."
+    },
+    {
+      "model": "Seedance 2.0",
+      "maker": "ByteDance",
+      "provider": "BytePlus ModelArk",
+      "unit": "usd_per_million_tokens",
+      "rates": { "480p": 7.0, "720p": 7.0, "1080p": 7.7, "4k": 4.0 },
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
+      "checked": "2026-12-01",
+      "note": "Online inference, input without video."
+    },
+    {
+      "model": "Seedance 2.0 Fast",
+      "maker": "ByteDance",
+      "provider": "BytePlus ModelArk",
+      "unit": "usd_per_million_tokens",
+      "rates": { "480p": 5.6, "720p": 5.6 },
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
+      "checked": "2026-12-01",
+      "note": "Online inference, input without video."
+    },
+    {
+      "model": "Seedance 2.0 Mini",
+      "maker": "ByteDance",
+      "provider": "BytePlus ModelArk",
+      "unit": "usd_per_million_tokens",
+      "rates": { "480p": 3.5, "720p": 3.5 },
+      "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106",
+      "checked": "2026-12-01",
+      "note": "Online inference, input without video."
+    },
+    {
+      "model": "Kling 4.0",
+      "maker": "Kuaishou",
+      "provider": "Kling AI",
+      "unit": "units_per_second",
+      "usd_per_unit": 0.156923,
+      "rates": { "720p": 1.0, "1080p": 1.5, "4k": 3.5 },
+      "source": "https://kling.ai/dev/pricing",
+      "checked": "2026-12-01",
+      "note": "No input video, no HDR. Kling sells prepaid packages of units; the unit price here is the list price of the smallest package ($510 for 3,250 units, sold at $500)."
+    },
+    {
+      "model": "Wan 3.0",
+      "maker": "Alibaba",
+      "provider": "Alibaba Cloud Model Studio",
+      "unit": "usd_per_second",
+      "rates": { "480p": 0.05, "720p": 0.1, "1080p": 0.2 },
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked": "2026-12-01",
+      "note": "International (Singapore) list price. On the day it was checked the page showed 30% off for a limited time: $0.035, $0.07 and $0.14."
+    },
+    {
+      "model": "Wan 3.0 Prime",
+      "maker": "Alibaba",
+      "provider": "Alibaba Cloud Model Studio",
+      "unit": "usd_per_second",
+      "rates": { "480p": 0.068, "720p": 0.14, "1080p": 0.28 },
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "checked": "2026-12-01",
+      "note": "International (Singapore) list price."
+    }
+  ]
+}

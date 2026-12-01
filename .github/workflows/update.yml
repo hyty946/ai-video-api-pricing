@@ -1,0 +1,38 @@
+name: Update prices
+
+on:
+  schedule:
+    # Every day at 03:17 UTC.
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild the price files
+        run: node scripts/update.mjs | tee update.log
+      - name: Commit when a price changed
+        run: |
+          if git diff --quiet -- data README.md; then
+            echo "No price changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          {
+            echo "Update prices ($(date -u +%F))"
+            echo
+            tail -n +2 update.log | head -40
+          } > message.txt
+          git commit -q -F message.txt
+          git push
