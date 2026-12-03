@@ -5,10 +5,10 @@ Avatar 6 Turbo,OpenRouter,aggregator,1080p,0.05,listed per second,https://openro
 Avatar 6 Turbo,OpenRouter,aggregator,2k,0.0875,listed per second,https://openrouter.ai/heygen/heygen-avatar-6-turbo,2026-12-01
 Avatar IV,OpenRouter,aggregator,720p,0.05,listed per second,https://openrouter.ai/heygen/avatar-iv,2026-12-01
 Avatar IV,OpenRouter,aggregator,1080p,0.05,listed per second,https://openrouter.ai/heygen/avatar-iv,2026-12-01
-Gemini Omni 1.1 Flash,OpenRouter,aggregator,360p,0.03379,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-01
-Gemini Omni 1.1 Flash,OpenRouter,aggregator,720p,0.10136,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-01
-Gemini Omni 1.1 Flash,OpenRouter,aggregator,1080p,0.15204,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-01
-Gemini Omni 1.1 Flash,OpenRouter,aggregator,4k,0.30408,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-01
+Gemini Omni 1.1 Flash,OpenRouter,aggregator,360p,0.02317,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-03
+Gemini Omni 1.1 Flash,OpenRouter,aggregator,720p,0.0695,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-03
+Gemini Omni 1.1 Flash,OpenRouter,aggregator,1080p,0.10426,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-03
+Gemini Omni 1.1 Flash,OpenRouter,aggregator,4k,0.20851,listed per second,https://openrouter.ai/google/gemini-omni-1.1-flash,2026-12-03
 Gemini Omni 1.2 Flash,OpenRouter,aggregator,360p,0.02317,listed per second,https://openrouter.ai/google/gemini-omni-1.2-flash,2026-12-01
 Gemini Omni 1.2 Flash,OpenRouter,aggregator,720p,0.0695,listed per second,https://openrouter.ai/google/gemini-omni-1.2-flash,2026-12-01
 Gemini Omni 1.2 Flash,OpenRouter,aggregator,1080p,0.10426,listed per second,https://openrouter.ai/google/gemini-omni-1.2-flash,2026-12-01
@@ -22,9 +22,9 @@ HappyHorse 1.0,OpenRouter,aggregator,1080p,0.1694,listed per second,https://open
 HappyHorse 1.1,OpenRouter,aggregator,720p,0.0988,listed per second,https://openrouter.ai/alibaba/happyhorse-1.1,2026-12-01
 HappyHorse 1.1,OpenRouter,aggregator,1080p,0.1278,listed per second,https://openrouter.ai/alibaba/happyhorse-1.1,2026-12-01
 HeyGen Video,OpenRouter,aggregator,480p,0.02,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-01
-HeyGen Video,OpenRouter,aggregator,768p,0.036,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-01
-HeyGen Video,OpenRouter,aggregator,1080p,0.1,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-01
-HeyGen Video,OpenRouter,aggregator,2k,0.1,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-01
+HeyGen Video,OpenRouter,aggregator,768p,0.035,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-03
+HeyGen Video,OpenRouter,aggregator,1080p,0.075,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-03
+HeyGen Video,OpenRouter,aggregator,2k,0.075,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-03
 Kling 4.0,Kling AI,maker,720p,0.15692,1 units per second x $0.156923 per unit,https://kling.ai/dev/pricing,2026-12-01
 Kling 4.0,OwlRouter,aggregator,720p,0.14,worked out from token or credit billing,https://owlrouter.ai/kling-api,2026-12-01
 Kling 4.0,Kling AI,maker,1080p,0.23538,1.5 units per second x $0.156923 per unit,https://kling.ai/dev/pricing,2026-12-01
