@@ -21,6 +21,12 @@ HappyHorse 1.0,OpenRouter,aggregator,720p,0.0988,listed per second,https://openr
 HappyHorse 1.0,OpenRouter,aggregator,1080p,0.1694,listed per second,https://openrouter.ai/alibaba/happyhorse-1.0,2026-12-01
 HappyHorse 1.1,OpenRouter,aggregator,720p,0.0988,listed per second,https://openrouter.ai/alibaba/happyhorse-1.1,2026-12-01
 HappyHorse 1.1,OpenRouter,aggregator,1080p,0.1278,listed per second,https://openrouter.ai/alibaba/happyhorse-1.1,2026-12-01
+HappyWan,OpenRouter,aggregator,480p,0.05,listed per second,https://openrouter.ai/alibaba/happywan,2026-12-08
+HappyWan,OpenRouter,aggregator,720p,0.1,listed per second,https://openrouter.ai/alibaba/happywan,2026-12-08
+HappyWan,OpenRouter,aggregator,1080p,0.2,listed per second,https://openrouter.ai/alibaba/happywan,2026-12-08
+HappyWan Prime,OpenRouter,aggregator,480p,0.068,listed per second,https://openrouter.ai/alibaba/happywan-prime,2026-12-08
+HappyWan Prime,OpenRouter,aggregator,720p,0.14,listed per second,https://openrouter.ai/alibaba/happywan-prime,2026-12-08
+HappyWan Prime,OpenRouter,aggregator,1080p,0.28,listed per second,https://openrouter.ai/alibaba/happywan-prime,2026-12-08
 HeyGen Video,OpenRouter,aggregator,480p,0.02,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-01
 HeyGen Video,OpenRouter,aggregator,768p,0.035,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-03
 HeyGen Video,OpenRouter,aggregator,1080p,0.075,listed per second,https://openrouter.ai/heygen/heygen-video-1,2026-12-03

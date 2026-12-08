@@ -252,6 +252,72 @@
       "model_id": "alibaba/happyhorse-1.1"
     },
     {
+      "model": "HappyWan",
+      "provider": "OpenRouter",
+      "kind": "aggregator",
+      "resolution": "480p",
+      "usd_per_second": 0.05,
+      "basis": "listed per second",
+      "source": "https://openrouter.ai/alibaba/happywan",
+      "checked": "2026-12-08",
+      "model_id": "alibaba/happywan"
+    },
+    {
+      "model": "HappyWan",
+      "provider": "OpenRouter",
+      "kind": "aggregator",
+      "resolution": "720p",
+      "usd_per_second": 0.1,
+      "basis": "listed per second",
+      "source": "https://openrouter.ai/alibaba/happywan",
+      "checked": "2026-12-08",
+      "model_id": "alibaba/happywan"
+    },
+    {
+      "model": "HappyWan",
+      "provider": "OpenRouter",
+      "kind": "aggregator",
+      "resolution": "1080p",
+      "usd_per_second": 0.2,
+      "basis": "listed per second",
+      "source": "https://openrouter.ai/alibaba/happywan",
+      "checked": "2026-12-08",
+      "model_id": "alibaba/happywan"
+    },
+    {
+      "model": "HappyWan Prime",
+      "provider": "OpenRouter",
+      "kind": "aggregator",
+      "resolution": "480p",
+      "usd_per_second": 0.068,
+      "basis": "listed per second",
+      "source": "https://openrouter.ai/alibaba/happywan-prime",
+      "checked": "2026-12-08",
+      "model_id": "alibaba/happywan-prime"
+    },
+    {
+      "model": "HappyWan Prime",
+      "provider": "OpenRouter",
+      "kind": "aggregator",
+      "resolution": "720p",
+      "usd_per_second": 0.14,
+      "basis": "listed per second",
+      "source": "https://openrouter.ai/alibaba/happywan-prime",
+      "checked": "2026-12-08",
+      "model_id": "alibaba/happywan-prime"
+    },
+    {
+      "model": "HappyWan Prime",
+      "provider": "OpenRouter",
+      "kind": "aggregator",
+      "resolution": "1080p",
+      "usd_per_second": 0.28,
+      "basis": "listed per second",
+      "source": "https://openrouter.ai/alibaba/happywan-prime",
+      "checked": "2026-12-08",
+      "model_id": "alibaba/happywan-prime"
+    },
+    {
       "model": "HeyGen Video",
       "provider": "OpenRouter",
       "kind": "aggregator",
